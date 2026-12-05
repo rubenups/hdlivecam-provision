@@ -12,7 +12,7 @@ android {
         minSdk = 24
         targetSdk = 34
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
     }
 
     buildTypes {
@@ -22,6 +22,8 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            // firmado con la clave de depuración: se instala sin más (no es para Google Play)
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
@@ -37,6 +39,8 @@ android {
     }
     composeOptions {
         kotlinCompilerExtensionVersion = "1.5.8"
+        // sin esto, el APK lleva las rutas absolutas de los .kt del PC donde se compila
+        useLiveLiterals = false
     }
 }
 

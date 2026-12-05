@@ -49,10 +49,10 @@ The app's screens are in Spanish for now.
 
 **Command line** (needs JDK 17):
 ```
-./gradlew assembleDebug        # Windows: .\gradlew.bat assembleDebug
+./gradlew assembleRelease      # Windows: .\gradlew.bat assembleRelease
 ```
-The APK ends up in `app/build/outputs/apk/debug/app-debug.apk`. The first build downloads Gradle 8.2
-and the AndroidX dependencies.
+The APK ends up in `app/build/outputs/apk/release/app-release.apk`, signed with your debug key. The
+first build downloads Gradle 8.2 and the AndroidX dependencies.
 
 ## Technical details
 - Kotlin + Jetpack Compose (Material 3), no third-party network libraries (only `java.net`).

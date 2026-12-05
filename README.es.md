@@ -48,10 +48,10 @@ APK(s).
 
 **Línea de comandos** (necesita un JDK 17):
 ```
-./gradlew assembleDebug        # Windows: .\gradlew.bat assembleDebug
+./gradlew assembleRelease      # Windows: .\gradlew.bat assembleRelease
 ```
-El APK queda en `app/build/outputs/apk/debug/app-debug.apk`. La primera vez descarga Gradle 8.2 y las
-dependencias de AndroidX.
+El APK queda en `app/build/outputs/apk/release/app-release.apk`, firmado con tu clave de depuración.
+La primera vez descarga Gradle 8.2 y las dependencias de AndroidX.
 
 ## Detalles técnicos
 - Kotlin + Jetpack Compose (Material 3), sin librerías de red de terceros (sólo `java.net`).
