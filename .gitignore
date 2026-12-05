@@ -1,0 +1,17 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build
+.kotlin
+# los APK van en Releases, no en el repo; y las claves de firma, nunca
+*.apk
+*.aab
+*.jks
+*.keystore

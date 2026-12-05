@@ -1,0 +1,4 @@
+<resources>
+    <!-- Tema de ventana de la Activity. La UI la dibuja Compose (Material 3). -->
+    <style name="Theme.HDlivecamProvision" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
